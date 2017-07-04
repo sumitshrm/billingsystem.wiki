@@ -29,7 +29,13 @@ INSERT INTO `config` (`id`, `version`, `cell_name`, `value`) VALUES
 (1, NULL, 'T_URL', 'http://localhost:8081/billingsystem/'),
 
 (2, NULL, 'T_EXCELGATEWAY_URL', 'http://localhost:8081/billingsystem/excelgateway'); 
- 
+
+INSERT INTO `template` (`id`, `content`, `content_type`, `description`, `file_size`, `name`, `type`, `url`, `version`) VALUES
+(1, {file}, '', 'ITEMS', 100, 'ITEMS', 'ITEMS', NULL, NULL);
+INSERT INTO `template` (`id`, `content`, `content_type`, `description`, `file_size`, `name`, `type`, `url`, `version`) VALUES
+(2, {file}, '', 'billforms', 0, 'Billforms', 'BILLFORMS', NULL, NULL);
+
+
 5. Import project as maven-project into eclipse
 
 6. Set JRE to 1.7 in eclipse
