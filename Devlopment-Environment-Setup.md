@@ -14,9 +14,9 @@ INSERT INTO `log_user_role` (`id`, `role_name`, `version`) VALUES
 
 INSERT INTO `log_user` (`id`, `enabled`, `password`, `username`, `version`) VALUES
 
-(1, '', 'admin', 'admin', NULL),
+(1, '1', 'admin', 'admin', NULL),
 
-(2, '', 'user', 'user', 6); 
+(2, '1', 'user', 'user', 6); 
 
 INSERT INTO `log_user_roles` (`log_user`, `roles`) VALUES
 
