@@ -35,6 +35,29 @@ INSERT INTO `template` (`id`, `content`, `content_type`, `description`, `file_si
 INSERT INTO `template` (`id`, `content`, `content_type`, `description`, `file_size`, `name`, `type`, `url`, `version`) VALUES
 (2, {file}, '', 'billforms', 0, 'Billforms', 'BILLFORMS', NULL, NULL);
 
+INSERT INTO `managed_document` (`id`, `description`, `file_size`, `url`, `version`, `aggreement`, `log_user`, `type`, `parent`) VALUES
+(191, 'my aggreements', 0, NULL, 1, NULL, 2, 2, NULL),
+(192, 'my documents', 0, NULL, 1, NULL, 2, 3, NULL),
+(193, 'my aggreements', 0, NULL, 1, NULL, 19, 2, NULL),
+(194, 'my documents', 0, NULL, 1, NULL, 19, 3, NULL),
+(208, 'my aggreements', 0, NULL, 0, NULL, 23, 2, NULL),
+(209, 'my documents', 0, NULL, 0, NULL, 23, 3, NULL),
+(211, 'my aggreements', 0, NULL, 0, NULL, 24, 2, NULL),
+(212, 'my documents', 0, NULL, 0, NULL, 24, 3, NULL),
+(231, 'my aggreements', 0, NULL, 0, NULL, 25, 2, NULL),
+(232, 'my documents', 0, NULL, 0, NULL, 25, 3, NULL),
+(236, 'my aggreements', 0, NULL, 0, NULL, 26, 2, NULL),
+(237, 'my documents', 0, NULL, 0, NULL, 26, 3, NULL),
+(240, 'my aggreements', 0, NULL, 0, NULL, 27, 2, NULL),
+(241, 'my documents', 0, NULL, 0, NULL, 27, 3, NULL),
+(248, 'my aggreements', 0, NULL, 0, NULL, 28, 2, NULL),
+(249, 'my documents', 0, NULL, 0, NULL, 28, 3, NULL),
+(254, 'my aggreements', 0, NULL, 0, NULL, 29, 2, NULL),
+(255, 'my documents', 0, NULL, 0, NULL, 29, 3, NULL),
+(256, 'my aggreements', 0, NULL, 0, NULL, 30, 2, NULL),
+(257, 'my documents', 0, NULL, 0, NULL, 30, 3, NULL),
+(259, 'my aggreements', 0, NULL, 0, NULL, 31, 2, NULL),
+(260, 'my documents', 0, NULL, 0, NULL, 31, 3, NULL);
 
 5. Import project as maven-project into eclipse
 
